@@ -2,8 +2,6 @@
 
 A web page for looking through brain tumour MRI scans. It opens NIfTI files laid out like the brain tumour set of the Medical Segmentation Decathlon and shows each scan in three directions and in 3D, with the tumour marked.
 
-It runs entirely in the browser. There is nothing to install, and your files are read on your computer and never uploaded.
-
 **For research only, not for diagnosis or treatment.**
 
 ## What it does
@@ -102,8 +100,6 @@ The estimate was then checked on 150 labelled scans of patients it was not train
 | Estimate and label file, the other scans | 131 | 0.89 |
 | Two label files of the same scan | 71 | 0.91 |
 
-The last row is there for comparison: 71 scans are in the dataset twice, each time with its own label file.
-
 The estimate covers the whole tumour, swelling included. It can miss tumour or mark healthy tissue. When it is less certain than usual, the 3D view says "low certainty".
 
 ## Good to know
@@ -132,5 +128,3 @@ The scans and labels come from the brain tumour set of the [Medical Segmentation
 > Antonelli M, Reinke A, Bakas S, et al. The Medical Segmentation Decathlon. *Nature Communications* 13, 4128 (2022). [doi:10.1038/s41467-022-30695-9](https://doi.org/10.1038/s41467-022-30695-9)
 
 The tumour estimate was trained on scans from that set, and the brain on the front page is traced from one of them, BRATS_084. Please keep this credit if you share the reader.
-
-The typeface is Atkinson Hyperlegible Next, from Google Fonts.
